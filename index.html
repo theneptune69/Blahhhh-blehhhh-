@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, My Izaa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="snow-layer" class="snow-layer" aria-hidden="true"></div>
+  <div id="kiss-layer" class="kiss-layer" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <!-- 1. INTRO GREETING -->
+    <section id="screen-intro" class="screen is-active" style="display: block;">
+      <article class="card center">
+        <div class="santa-badge" aria-hidden="true">
+          <svg viewBox="0 0 80 80" width="68" height="68" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="36" fill="#fdf4f6" stroke="#e9cfd5" stroke-width="2" />
+            <path d="M22 36 C24 18, 56 18, 58 36 Z" fill="#c2525f" />
+            <rect x="20" y="34" width="40" height="8" rx="4" fill="#ffffff" />
+            <circle cx="56" cy="20" r="5" fill="#ffffff" />
+            <circle cx="40" cy="48" r="14" fill="#fde2d4" />
+            <path d="M25 49 C25 65, 55 65, 55 49 C50 56, 30 56, 25 49 Z" fill="#ffffff" />
+            <circle cx="35" cy="45" r="2" fill="#3a2f2f" />
+            <circle cx="45" cy="45" r="2" fill="#3a2f2f" />
+            <circle cx="40" cy="49" r="2.5" fill="#e58a8a" />
+          </svg>
+        </div>
+
+        <div class="tag">Christmas 2026 &middot; For My Wife</div>
+        <h1>For My Izaa</h1>
+
+        <div class="wish-copy">
+          <p>
+            Hey my prettiest girl, my Izaaa… Welcome to your little Christmas corner made just by me.
+            Before you even click a single button, I just want to pause for a second and say thank
+            you—from the absolute bottom of my heart—for surviving me, tolerating me, and still
+            choosing to love me every single day! You know every single side of me—the weird side,
+            the freaky side, the crazy and slightly unhinged side, the moments when I think I’m not
+            good enough or feel ugly, and even those silly, unfiltered perverted moments when I act
+            like a total goofball—and yet, you never run away. Instead, you just laugh with me, tease
+            me back, and love me even more.
+          </p>
+          <p>
+            Thank you for being my biggest supporter and my safe place, even from thousands of miles
+            away. Every time I feel low or exhausted, your voice messages instantly fix my mood, and
+            every random snap you send is literally the highlight of my day! I know I mess up
+            sometimes and accidentally make you upset or overthink things, and I’m truly sorry for
+            every single moment I wasn’t my best for you. At the same time, thank you for all the
+            late-night laughs, the chaotic conversations, the inside jokes, and the pure joy we share.
+            You are my motivation, my favorite person, and the sweetest blessing I could ever ask
+            for. I love you more than words, code, or any website could ever hold!
+          </p>
+        </div>
+
+        <p class="christmas-wish">
+          Merry Christmas, my Izaa &mdash; wishing you the softest, warmest holiday season.
+        </p>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="hub">Continue</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 2. GIFT BOX HUB (NO WOODEN HOUSE) -->
+    <section id="screen-hub" class="screen">
+      <article class="card center">
+        <div class="tag">Your Surprises</div>
+        <h2>Choose a Little Gift</h2>
+        <p class="subtitle">Take your time, pretty girl. Everything here is made softly just for you.</p>
+
+        <div class="hub-grid">
+          <button type="button" class="gift-card" data-go="gift1">
+            <span class="gift-icon">&#127925;</span>
+            <span class="gift-title">Gift Box 1</span>
+            <span class="gift-desc">Our two photos, your song &amp; my voice note</span>
+          </button>
+
+          <button type="button" class="gift-card" data-go="gift2">
+            <span class="gift-icon">&#10024;</span>
+            <span class="gift-title">Gift Box 2</span>
+            <span class="gift-desc">A soft little Christmas mini-game</span>
+          </button>
+
+          <button type="button" class="gift-card" data-go="gift3">
+            <span class="gift-icon">&#128248;</span>
+            <span class="gift-title">Gift Box 3</span>
+            <span class="gift-desc">Sweet moments &amp; notes across the miles</span>
+          </button>
+
+          <button type="button" class="gift-card" data-go="miss">
+            <span class="gift-icon">&#128140;</span>
+            <span class="gift-title">Quick Question</span>
+            <span class="gift-desc">How much does my pretty wife miss me?</span>
+          </button>
+
+          <button type="button" class="gift-card" data-go="gift6">
+            <span class="gift-icon">&#127800;</span>
+            <span class="gift-title">Gift Box 6</span>
+            <span class="gift-desc">Four frames of you &amp; why I adore you</span>
+          </button>
+
+          <button type="button" class="gift-card" data-go="final">
+            <span class="gift-icon">&#128139;</span>
+            <span class="gift-title">Final Gift</span>
+            <span class="gift-desc">Closing note, soft kisses &amp; Snapchat</span>
+          </button>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" data-go="intro">Back to Intro</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 3. GIFT BOX 1 — DUAL PHOTOS + DUAL AUDIO PLAYERS -->
+    <section id="screen-gift1" class="screen">
+      <article class="card">
+        <div class="center">
+          <div class="tag">Gift Box 1</div>
+          <h2>Us &amp; Our Voices</h2>
+          <p class="subtitle">Put your headphones in, press play, and stay close for a minute.</p>
+        </div>
+
+        <div class="dual-photos">
+          <figure class="photo-slot">
+            <div class="photo-frame">
+              <img src="./izaa-1.jpg" alt="Us" class="photo-img" data-fallback="us" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#128149;</span>
+                <span>Add <code>izaa-1.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="photo-caption">us</figcaption>
+          </figure>
+
+          <figure class="photo-slot">
+            <div class="photo-frame">
+              <img src="./iza-2.jpg" alt="Daddy's girl" class="photo-img" data-fallback="daddy's girl" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#127801;</span>
+                <span>Add <code>iza-2.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="photo-caption">daddy's girl</figcaption>
+          </figure>
+        </div>
+
+        <div class="players-stack">
+          <div class="player-box">
+            <div class="player-head">
+              <div>
+                <div class="player-label">Background Song</div>
+                <div class="player-title">izabelle.mp3</div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-audio-toggle="music-audio">Play</button>
+            </div>
+            <audio id="music-audio" src="./izabelle.mp3" preload="metadata"></audio>
+            <input type="range" class="player-range" data-audio-seek="music-audio" min="0" max="100" value="0" />
+            <div class="player-meta">
+              <span data-audio-time="music-audio">0:00 / 0:00</span>
+              <span data-audio-status="music-audio" class="status-note">Ready</span>
+            </div>
+          </div>
+
+          <div class="player-box">
+            <div class="player-head">
+              <div>
+                <div class="player-label">Personal Voice Note</div>
+                <div class="player-title">prince.mp3</div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-audio-toggle="voice-audio">Play</button>
+            </div>
+            <audio id="voice-audio" src="./prince.mp3" preload="metadata"></audio>
+            <input type="range" class="player-range" data-audio-seek="voice-audio" min="0" max="100" value="0" />
+            <div class="player-meta">
+              <span data-audio-time="voice-audio">0:00 / 0:00</span>
+              <span data-audio-status="voice-audio" class="status-note">Ready</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="gift2">Next: Gift Box 2</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 4. GIFT BOX 2 — SOFT AESTHETIC MINI-GAME (NO PHOTOS) -->
+    <section id="screen-gift2" class="screen">
+      <article class="card">
+        <div class="center">
+          <div class="tag">Gift Box 2</div>
+          <h2>Catch the Soft Snowflakes</h2>
+          <p class="subtitle">Move the pastel tray to catch 15 glowing flakes and unlock a sweet note.</p>
+        </div>
+
+        <div class="game-top">
+          <span>Caught: <strong id="game-score">0</strong> / 15</span>
+          <span>Time: <strong id="game-timer">30</strong>s</span>
+          <button type="button" id="start-game-btn" class="btn btn-primary btn-sm">Start Game</button>
+        </div>
+
+        <canvas id="game-board" width="640" height="320"></canvas>
+        <div id="game-message" class="soft-note-box center" hidden></div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="gift3">Next: Gift Box 3</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. GIFT BOX 3 — 3 TO 6 PHOTO GALLERY & NOTES -->
+    <section id="screen-gift3" class="screen">
+      <article class="card">
+        <div class="center">
+          <div class="tag">Gift Box 3</div>
+          <h2>Little Moments, Miles Apart</h2>
+          <p class="subtitle">Every random snap, late-night laugh, and quiet memory stays close to me.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="photo-frame">
+              <img src="./izaa-3.jpg" alt="Late-night laughs" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#127769;</span>
+                <span>Add <code>izaa-3.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="gallery-note">For all the late-night laughs that make time disappear.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="photo-frame">
+              <img src="./izaa-4.jpg" alt="Your voice notes" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#127911;</span>
+                <span>Add <code>izaa-4.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="gallery-note">Your voice messages still fix my entire mood in seconds.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="photo-frame">
+              <img src="./izaa-5.jpg" alt="Random snaps" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#128247;</span>
+                <span>Add <code>izaa-5.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="gallery-note">Every random snap you send is the highlight of my whole day.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="photo-frame">
+              <img src="./izaa-6.jpg" alt="Our future" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#10024;</span>
+                <span>Add <code>izaa-6.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="gallery-note">Counting down until these miles turn into right beside you.</figcaption>
+          </figure>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="miss">Next: Quick Question</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. "HOW MUCH DO YOU MISS ME?" -->
+    <section id="screen-miss" class="screen">
+      <article class="card center">
+        <div class="tag">Just Between Us</div>
+        <h2>How much does my pretty wife miss me?</h2>
+        <p class="subtitle">Pick one or slide it honestly, baby.</p>
+
+        <div class="miss-chips" id="miss-chips">
+          <button type="button" class="chip" data-miss="So much">So much</button>
+          <button type="button" class="chip" data-miss="Too much to measure">Too much to measure</button>
+          <button type="button" class="chip" data-miss="Every single minute">Every single minute</button>
+          <button type="button" class="chip" data-miss="More than words">More than words</button>
+        </div>
+
+        <div class="slider-wrap">
+          <input type="range" id="miss-slider" min="1" max="100" value="85" />
+          <div class="slider-label">Current level: <strong id="miss-percent">85%</strong></div>
+          <button type="button" id="miss-submit-btn" class="btn btn-primary btn-sm">Tell Daddy</button>
+        </div>
+
+        <div id="miss-reply" class="soft-note-box" hidden></div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="gift6">Next: Gift Box 6</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 7. GIFT BOX 6 — FOUR COMPLIMENT FRAMES -->
+    <section id="screen-gift6" class="screen">
+      <article class="card">
+        <div class="center">
+          <div class="tag">Gift Box 6</div>
+          <h2>Four Frames of Izabelle</h2>
+          <p class="subtitle">Soft, effortless, and impossibly easy to love.</p>
+        </div>
+
+        <div class="editorial-grid">
+          <figure class="editorial-frame">
+            <div class="photo-frame tall">
+              <img src="./izabelle-1.jpg" alt="Izabelle frame 1" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#127800;</span>
+                <span>Add <code>izabelle-1.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="editorial-caption">
+              <strong>Your Warmth</strong>
+              <span>You make even the hardest days feel calm just by showing up.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-frame">
+            <div class="photo-frame tall">
+              <img src="./izabelle-2.jpg" alt="Izabelle frame 2" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#10024;</span>
+                <span>Add <code>izabelle-2.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="editorial-caption">
+              <strong>Your Eyes &amp; Smile</strong>
+              <span>The kind of pretty that doesn't even have to try—it just softens the whole room.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-frame">
+            <div class="photo-frame tall">
+              <img src="./izabelle-3.jpg" alt="Izabelle frame 3" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#128140;</span>
+                <span>Add <code>izabelle-3.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="editorial-caption">
+              <strong>Your Peace</strong>
+              <span>My favorite safe place, no matter how many miles sit between us.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-frame">
+            <div class="photo-frame tall">
+              <img src="./izabelle-4.jpg" alt="Izabelle frame 4" class="photo-img" />
+              <div class="photo-fallback" hidden>
+                <span class="fallback-emoji">&#128149;</span>
+                <span>Add <code>izabelle-4.jpg</code></span>
+              </div>
+            </div>
+            <figcaption class="editorial-caption">
+              <strong>My Favorite Person</strong>
+              <span>Every version of you—sweet, sleepy, silly, or teasing—is still my favorite.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-go="final">Open Final Gift</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 8. FINAL GIFT — CLOSING MESSAGE, KISSES & SNAPCHAT -->
+    <section id="screen-final" class="screen">
+      <article class="card center">
+        <div class="tag">Final Gift</div>
+        <h2>Always Yours, My Wife</h2>
+
+        <div class="wish-copy">
+          <p>
+            No matter how far apart we are right now, you never feel far from my heart. Thank you
+            for being my Christmas, my calm, my chaos, and the sweetest love I have ever known.
+          </p>
+        </div>
+
+        <div class="kiss-boy-box">
+          <div class="kiss-boy-svg" aria-hidden="true">
+            <svg viewBox="0 0 120 110" width="112" height="104" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="52" cy="50" r="24" fill="#fde2d4" />
+              <path d="M28 45 C30 22, 74 22, 76 45 C68 35, 38 35, 28 45 Z" fill="#3a2f2f" />
+              <circle cx="44" cy="48" r="2.5" fill="#2d2424" />
+              <path d="M56 48 Q60 44 64 48" stroke="#2d2424" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M50 59 Q54 57 57 60 Q54 63 50 61" fill="#d96b78" />
+              <ellipse cx="40" cy="55" rx="4" ry="2.2" fill="#f3b6bf" opacity="0.7" />
+              <ellipse cx="64" cy="55" rx="4" ry="2.2" fill="#f3b6bf" opacity="0.7" />
+              <path d="M36 74 C36 68, 68 68, 68 74 L74 100 L30 100 Z" fill="#6f8b7d" />
+              <text x="74" y="46" font-size="18">&#128139;</text>
+              <text x="92" y="28" font-size="14">&#10024;</text>
+            </svg>
+          </div>
+          <p class="perfect-line">you're perfect, my wife</p>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="kiss-btn" class="btn btn-rose">Send a Soft Kiss &#128139;</button>
+          <a id="snap-btn" class="btn btn-primary" href="https://www.snapchat.com/" target="_blank" rel="noopener noreferrer">
+            come to daddy on snapchat baby &#128139;
+          </a>
+        </div>
+
+        <p id="snap-note" class="status-note" hidden></p>
+
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" data-go="hub">Back to Boxes</button>
+          <button type="button" class="btn btn-ghost" data-go="intro">Replay from Start</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
